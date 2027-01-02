@@ -127,7 +127,8 @@ function afficher() {
   var liste = document.getElementById('liste');
   if (!donnees) return;
   document.getElementById('soustitre').textContent =
-      donnees.date_lisible + ' — bilan de ' + donnees.periode;
+      donnees.date_lisible + ' — ' + ('bilan de ' + donnees.periode)
+          .replace('de les vacances', 'des vacances');
   clefaits = CLE_FAITS + donnees.date;
   faits = lire(clefaits, []);
 
